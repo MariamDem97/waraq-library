@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>مكتبة ورق | تواصل معنا</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header class="site-header">
+            <div class="orn">❦ ❦</div>
+            <div class="mast">مكتبة ورق<small>عالمك الهادئ للقراءة والمعرفة · تأسست لمحبي الكتب</small></div>
+            <div class="rules"></div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">عن المكتبة</a></li>
+                    <li><a href="contact.html" class="active">تواصل معنا</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="container">
+            <section class="sec">
+                <div class="sec-head">
+                    <span class="no">٠١</span>
+                    <h1>تواصل معنا</h1>
+                    <span class="hint">بريد القراء</span>
+                </div>
+
+                <div class="contact-layout">
+                    <form id="contactForm" class="art form-box" novalidate>
+                        <label for="name">الاسم:</label>
+                        <input type="text" id="name" name="name" placeholder="اكتب اسمك الكامل">
+
+                        <label for="email">البريد الإلكتروني:</label>
+                        <input type="email" id="email" name="email" placeholder="example@mail.com">
+
+                        <label for="subject">الموضوع:</label>
+                        <input type="text" id="subject" name="subject" placeholder="استفسار عن كتاب أو حجز قاعة">
+
+                        <label for="message">الرسالة:</label>
+                        <textarea id="message" name="message" rows="5" placeholder="اكتب رسالتك هنا..."></textarea>
+
+                        <button type="submit" class="btn">إرسال الرسالة</button>
+                        <p id="formMessage"></p>
+                    </form>
+
+                    <aside class="art info-box">
+                        <h2>معلومات المكتبة</h2>
+                        <div class="info-row"><span>العنوان</span><b>العراق - بابل - الحلة، حي الجمعية</b></div>
+                        <div class="info-row"><span>الهاتف</span><b>0770 987 6543</b></div>
+                        <div class="info-row"><span>الدوام</span><b>يومياً عدا صباح الجمعة</b></div>
+                        <div class="letter">
+                            «نرحب باقتراحاتكم للكتب الجديدة التي ترغبون في توفيرها داخل أرفف المكتبة.»
+                            <b>— إدارة مكتبة ورق</b>
+                        </div>
+                    </aside>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <h3>مكتبة ورق الثقافية</h3>
+            <p>© 2026 جميع الحقوق محفوظة — صُممت بحب لمحبي القراءة والورق.</p>
+        </footer>
+
+        <script src="js/script.js"></script>
+    </body>
+
+</html>
