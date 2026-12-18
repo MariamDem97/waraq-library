@@ -551,3 +551,84 @@ footer,
     position: relative;
     z-index: 2;
 }
+
+
+.book-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.book-ph {
+    position: relative;
+    height: 210px;
+    overflow: hidden;
+    background: var(--wine);
+}
+
+.book-ph img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.35s;
+}
+
+.book-card:hover .book-ph img {
+    transform: scale(1.05);
+}
+
+.book-badge {
+    position: absolute;
+    top: 12px;
+    inset-inline-start: 12px;
+    font-family: var(--f-ui);
+    font-weight: 700;
+    font-size: 0.72rem;
+    color: #fff;
+    padding: 4px 12px;
+    border-radius: 999px;
+}
+
+.book-badge.sale {
+    background: var(--wine);
+}
+
+.book-badge.borrow {
+    background: var(--amber);
+}
+
+.book-badge.both {
+    background: var(--rust);
+}
+
+.book-card .bd {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.book-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    border-top: 1px dotted var(--line);
+    margin-top: auto;
+    padding-top: 14px;
+}
+
+.book-meta {
+    font-family: var(--f-ui);
+    font-size: 0.75rem;
+    color: var(--soft);
+    font-weight: 600;
+}
+
+.reserve-btn {
+    padding: 6px 16px;
+    font-size: 0.78rem;
+}
+
+.reserve-btn.reserved {
+    background: #15803d;
+    cursor: default;
+}
